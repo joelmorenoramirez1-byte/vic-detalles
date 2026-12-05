@@ -1,0 +1,2 @@
+# vic-detalles
+vic detalles
